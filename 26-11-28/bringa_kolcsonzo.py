@@ -31,7 +31,7 @@ if __name__ == "__main__":
 
     bevetel = 0
     for kolcsonzes in kolcsonzesek:
-        bevetel += kolcsonzes.napi_dij
+        bevetel += kolcsonzes.napi_dij * kolcsonzes.idotartam
     print(f"E hónapban a bevétel {bevetel} Ft")
 
     keresett_azonosito = input("Add meg a keresett azonosítót: ")
@@ -42,4 +42,10 @@ if __name__ == "__main__":
             alkalommal += 1
             napra += kolcsonzes.idotartam
 
-    print(f"Ezt a biciklit({keresett_azonosito}) {alkalommal} alkalommal és összesen {napra} napra kölcsönözték ki.")
+    if alkalommal > 0:
+        print(
+            f"Ezt a biciklit ({keresett_azonosito}) {alkalommal} alkalommal és összesen"
+            f" {napra} napra kölcsönözték ki."
+        )
+    else:
+        print("Nincs ilyen bicikli az adatbázisban.")
