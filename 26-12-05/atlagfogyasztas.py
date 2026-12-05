@@ -10,4 +10,4 @@ uzemanyag = int(input("Add meg mennyi üzemanyagot tankoltál: "))
 tavolsag = km_most - km_elozo
 fogyasztas = uzemanyag * 100 / tavolsag
 
-print(f"Az autó átalgfogyasztása: {fogyasztas} l/100km")
+print(f"Az autó átlagfogyasztása: {fogyasztas} l/100km")
