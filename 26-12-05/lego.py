@@ -16,8 +16,10 @@ with open("lego_keszletDB.txt", "r", encoding="utf-8") as lego:
     next(lego)
     for sor in lego:
         adatok = sor.strip().split(";")
-        akcios_ar  = int(adatok[2]) * (100 - int(adatok[3])) / 100
-        legok.append((adatok[0], adatok[1], int(adatok[2]), int(adatok[3]), int(adatok[4]), akcios_ar))
+        egysegar = int(adatok[2])
+        akcio = int(adatok[3])
+        akcios_ar  = egysegar * (100 - akcio) / 100
+        legok.append((adatok[0], adatok[1], egysegar, akcio, int(adatok[4]), akcios_ar))
 
 keszleten = 0
 for l in legok:
